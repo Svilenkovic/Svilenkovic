@@ -22,7 +22,7 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 </table>
 
 <details>
-<summary><b>Svi projekti (85)</b></summary>
+<summary><b>Svi projekti (88)</b></summary>
 
 **Web prodavnice**
 
@@ -60,6 +60,9 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 | [Auto Servis Miljan94](https://github.com/Svilenkovic/miljan94-case-study) | Auto servis, Leskovac | [miljan94.com](https://miljan94.com/) |
 | [Ana Zorana Brajović](https://github.com/Svilenkovic/ana-zorana-brajovic-case-study) | Sajt dirigenta, Beograd | [anazoranabrajovic.com](https://anazoranabrajovic.com/) |
 | [Poslastičarnica Dubrava](https://github.com/Svilenkovic/dubrava-sombor-case-study) | Poslastičarnica, Sombor | [dubrava.rs](https://dubrava.rs/) |
+| [Geodetski biro Geometar](https://github.com/Svilenkovic/geometar-case-study) | Sajt geodetskog biroa, Novi Sad | [gbgeometar.rs](https://gbgeometar.rs/) |
+| [MS Lion Consulting](https://github.com/Svilenkovic/ms-lion-consulting-case-study) | Sajt uvoznika ribljih konzervi, Beograd | [mslionconsulting.com](https://mslionconsulting.com/) |
+| [SPRESSYSTEMS](https://github.com/Svilenkovic/spressystems-case-study) | Sajt sistemskog integratora, Požarevac | [spressystems.rs](https://spressystems.rs/) |
 | [REGUL](https://github.com/Svilenkovic/regul-case-study) | Katalog veleprodaje higijene, Beograd | [regul011.com](https://www.regul011.com/) |
 | [Ultra Nova](https://github.com/Svilenkovic/ultra-nova-case-study) | Škola masaže i joge, Novi Sad | [ultranovawellness.com](https://ultranovawellness.com/) |
 | [Labback Studio](https://github.com/Svilenkovic/labback-studio-case-study) | Agencija za kampanje sa kreatorima, Kraljevo | [labbackstudio.com](https://www.labbackstudio.com/) |
