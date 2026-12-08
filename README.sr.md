@@ -22,7 +22,7 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 </table>
 
 <details>
-<summary><b>Svi projekti (88)</b></summary>
+<summary><b>Svi projekti (87)</b></summary>
 
 **Web prodavnice**
 
@@ -97,7 +97,6 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 | [OnBeat.ba](https://github.com/Svilenkovic/onbeat-ba-case-study) | DJ škola i produkcija događaja, Sarajevo | [onbeat.ba](https://onbeat.ba/) |
 | [Aleksa Insajder](https://github.com/Svilenkovic/aleksa-insajder-case-study) | Sportski kreator sadržaja, Srbija | [aleksainsajder.rs](https://aleksainsajder.rs/) |
 | [Bata Stanković PR](https://github.com/Svilenkovic/bata-stankovic-case-study) | Knjigovodstvena agencija, Lebane | [batastankovic.com](https://batastankovic.com/) |
-| [Detailing 016](https://github.com/Svilenkovic/detailing-016-case-study) | Auto detailing studio, Leskovac | [detailing016.rs](https://detailing016.rs/) |
 | [Ivković Prevoz](https://github.com/Svilenkovic/ivkovic-prevoz-case-study) | Ogrevno drvo, prevoz i šlep, Leskovac | [ivkovicprevoz.rs](https://ivkovicprevoz.rs/) |
 | [Milan Vlasić](https://github.com/Svilenkovic/milan-vlasic-case-study) | Agent za nekretnine, Sidnej i Beograd | [bre.rs](https://bre.rs/) |
 | [Duca Dizajn](https://github.com/Svilenkovic/duca-dizajn-case-study) | Portfolio grafičkog dizajna, Novi Sad | [ducadizajn.svilenkovic.com](https://ducadizajn.svilenkovic.com/) |
