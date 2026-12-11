@@ -22,7 +22,7 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 </table>
 
 <details>
-<summary><b>Svi projekti (90)</b></summary>
+<summary><b>Svi projekti (91)</b></summary>
 
 **Web prodavnice**
 
@@ -104,6 +104,7 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 | [Trubački orkestar Merak](https://github.com/Svilenkovic/trubaci-merak-case-study) | Sajt trubačkog orkestra, Švajcarska i Francuska | [trubacimerak.com](https://trubacimerak.com/) |
 | [Kozja posla](https://github.com/Svilenkovic/kozja-posla-case-study) | Portal prenet sa Wixa, Hrvatska | [kozjaposla.com](https://www.kozjaposla.com/) |
 | [Beta Plan](https://github.com/Svilenkovic/betaplan-case-study) | Sajt građevinske firme, Rijeka | [betaplan.hr](https://betaplan.hr/) |
+| [Rođendaonica Baltazar](https://github.com/Svilenkovic/baltazar-case-study) | Sajt rođendaonice, Rijeka | [baltazar-rijeka.hr](https://baltazar-rijeka.hr/) |
 
 **Web aplikacije i alati**
 

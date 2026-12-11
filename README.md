@@ -22,7 +22,7 @@ Every project below has its own repository with screenshots, the stack and a lin
 </table>
 
 <details>
-<summary><b>All projects (90)</b></summary>
+<summary><b>All projects (91)</b></summary>
 
 **Web shops**
 
@@ -104,6 +104,7 @@ Every project below has its own repository with screenshots, the stack and a lin
 | [Trubački orkestar Merak](https://github.com/Svilenkovic/trubaci-merak-case-study) | Brass band website, Switzerland and France | [trubacimerak.com](https://trubacimerak.com/) |
 | [Kozja posla](https://github.com/Svilenkovic/kozja-posla-case-study) | Article portal moved from Wix, Croatia | [kozjaposla.com](https://www.kozjaposla.com/) |
 | [Beta Plan](https://github.com/Svilenkovic/betaplan-case-study) | Construction company website, Rijeka | [betaplan.hr](https://betaplan.hr/) |
+| [Rođendaonica Baltazar](https://github.com/Svilenkovic/baltazar-case-study) | Children's party venue website, Rijeka | [baltazar-rijeka.hr](https://baltazar-rijeka.hr/) |
 
 **Web apps and tools**
 
