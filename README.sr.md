@@ -22,7 +22,7 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 </table>
 
 <details>
-<summary><b>Svi projekti (87)</b></summary>
+<summary><b>Svi projekti (90)</b></summary>
 
 **Web prodavnice**
 
@@ -101,6 +101,9 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 | [Milan Vlasić](https://github.com/Svilenkovic/milan-vlasic-case-study) | Agent za nekretnine, Sidnej i Beograd | [bre.rs](https://bre.rs/) |
 | [Duca Dizajn](https://github.com/Svilenkovic/duca-dizajn-case-study) | Portfolio grafičkog dizajna, Novi Sad | [ducadizajn.svilenkovic.com](https://ducadizajn.svilenkovic.com/) |
 | [FOX Models](https://github.com/Svilenkovic/fox-models-case-study) | Redizajn za modelsku agenciju, Beograd | [models.svilenkovic.rs](https://models.svilenkovic.rs/) |
+| [Trubački orkestar Merak](https://github.com/Svilenkovic/trubaci-merak-case-study) | Sajt trubačkog orkestra, Švajcarska i Francuska | [trubacimerak.com](https://trubacimerak.com/) |
+| [Kozja posla](https://github.com/Svilenkovic/kozja-posla-case-study) | Portal prenet sa Wixa, Hrvatska | [kozjaposla.com](https://www.kozjaposla.com/) |
+| [Beta Plan](https://github.com/Svilenkovic/betaplan-case-study) | Sajt građevinske firme, Rijeka | [betaplan.hr](https://betaplan.hr/) |
 
 **Web aplikacije i alati**
 

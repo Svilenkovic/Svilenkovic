@@ -22,7 +22,7 @@ Every project below has its own repository with screenshots, the stack and a lin
 </table>
 
 <details>
-<summary><b>All projects (87)</b></summary>
+<summary><b>All projects (90)</b></summary>
 
 **Web shops**
 
@@ -101,6 +101,9 @@ Every project below has its own repository with screenshots, the stack and a lin
 | [Milan Vlasić](https://github.com/Svilenkovic/milan-vlasic-case-study) | Real estate agent, Sydney and Belgrade | [bre.rs](https://bre.rs/) |
 | [Duca Dizajn](https://github.com/Svilenkovic/duca-dizajn-case-study) | Graphic design portfolio, Novi Sad | [ducadizajn.svilenkovic.com](https://ducadizajn.svilenkovic.com/) |
 | [FOX Models](https://github.com/Svilenkovic/fox-models-case-study) | Modeling agency redesign, Belgrade | [models.svilenkovic.rs](https://models.svilenkovic.rs/) |
+| [Trubački orkestar Merak](https://github.com/Svilenkovic/trubaci-merak-case-study) | Brass band website, Switzerland and France | [trubacimerak.com](https://trubacimerak.com/) |
+| [Kozja posla](https://github.com/Svilenkovic/kozja-posla-case-study) | Article portal moved from Wix, Croatia | [kozjaposla.com](https://www.kozjaposla.com/) |
+| [Beta Plan](https://github.com/Svilenkovic/betaplan-case-study) | Construction company website, Rijeka | [betaplan.hr](https://betaplan.hr/) |
 
 **Web apps and tools**
 
