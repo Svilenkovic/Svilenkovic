@@ -22,7 +22,7 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 </table>
 
 <details>
-<summary><b>Svi projekti (91)</b></summary>
+<summary><b>Svi projekti (92)</b></summary>
 
 **Web prodavnice**
 
@@ -105,6 +105,7 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 | [Kozja posla](https://github.com/Svilenkovic/kozja-posla-case-study) | Portal prenet sa Wixa, Hrvatska | [kozjaposla.com](https://www.kozjaposla.com/) |
 | [Beta Plan](https://github.com/Svilenkovic/betaplan-case-study) | Sajt građevinske firme, Rijeka | [betaplan.hr](https://betaplan.hr/) |
 | [Rođendaonica Baltazar](https://github.com/Svilenkovic/baltazar-case-study) | Sajt rođendaonice, Rijeka | [baltazar-rijeka.hr](https://baltazar-rijeka.hr/) |
+| [Tomić Dental Lab](https://github.com/Svilenkovic/tomic-dental-lab-case-study) | Sajt zubotehničke laboratorije, Beograd | [tomicdentallab.rs](https://tomicdentallab.rs/) |
 
 **Web aplikacije i alati**
 
