@@ -22,7 +22,7 @@ Every project below has its own repository with screenshots, the stack and a lin
 </table>
 
 <details>
-<summary><b>All projects (92)</b></summary>
+<summary><b>All projects (93)</b></summary>
 
 **Web shops**
 
@@ -106,6 +106,7 @@ Every project below has its own repository with screenshots, the stack and a lin
 | [Beta Plan](https://github.com/Svilenkovic/betaplan-case-study) | Construction company website, Rijeka | [betaplan.hr](https://betaplan.hr/) |
 | [Rođendaonica Baltazar](https://github.com/Svilenkovic/baltazar-case-study) | Children's party venue website, Rijeka | [baltazar-rijeka.hr](https://baltazar-rijeka.hr/) |
 | [Tomić Dental Lab](https://github.com/Svilenkovic/tomic-dental-lab-case-study) | Dental laboratory website, Belgrade | [tomicdentallab.rs](https://tomicdentallab.rs/) |
+| [Lovačko udruženje „Mića Popović“](https://github.com/Svilenkovic/lovacko-udruzenje-barajevo-case-study) | Hunting association website, Barajevo | [barajevolov.rs](https://barajevolov.rs/) |
 
 **Web apps and tools**
 

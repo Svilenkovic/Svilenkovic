@@ -22,7 +22,7 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 </table>
 
 <details>
-<summary><b>Svi projekti (92)</b></summary>
+<summary><b>Svi projekti (93)</b></summary>
 
 **Web prodavnice**
 
@@ -106,6 +106,7 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 | [Beta Plan](https://github.com/Svilenkovic/betaplan-case-study) | Sajt građevinske firme, Rijeka | [betaplan.hr](https://betaplan.hr/) |
 | [Rođendaonica Baltazar](https://github.com/Svilenkovic/baltazar-case-study) | Sajt rođendaonice, Rijeka | [baltazar-rijeka.hr](https://baltazar-rijeka.hr/) |
 | [Tomić Dental Lab](https://github.com/Svilenkovic/tomic-dental-lab-case-study) | Sajt zubotehničke laboratorije, Beograd | [tomicdentallab.rs](https://tomicdentallab.rs/) |
+| [Lovačko udruženje „Mića Popović“](https://github.com/Svilenkovic/lovacko-udruzenje-barajevo-case-study) | Sajt lovačkog udruženja, Barajevo | [barajevolov.rs](https://barajevolov.rs/) |
 
 **Web aplikacije i alati**
 
