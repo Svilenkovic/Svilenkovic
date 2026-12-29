@@ -22,7 +22,7 @@ Every project below has its own repository with screenshots, the stack and a lin
 </table>
 
 <details>
-<summary><b>All projects (93)</b></summary>
+<summary><b>All projects (94)</b></summary>
 
 **Web shops**
 
@@ -33,6 +33,7 @@ Every project below has its own repository with screenshots, the stack and a lin
 | [Hemax Pro Wash](https://github.com/Svilenkovic/hemax-pro-wash-case-study) | Cleaning chemicals shop, Leskovac | [hemaxprowash.com](https://hemaxprowash.com/) |
 | [Prva Lekcija](https://github.com/Svilenkovic/prva-lekcija-case-study) | Matura exam prep, Zagreb | [prvalekcija.com](https://prvalekcija.com/) |
 | [Shop Poppers](https://github.com/Svilenkovic/shop-poppers-case-study) | Online shop and catalogue, Serbia | [shoppoppers.rs](https://shoppoppers.rs/) |
+| [ELINS](https://github.com/Svilenkovic/elins-case-study) | Electrical equipment store, Novi Sad | [elinsshop.com](https://elinsshop.com/) |
 
 **Portals and ordering platforms**
 

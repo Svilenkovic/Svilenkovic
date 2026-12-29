@@ -22,7 +22,7 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 </table>
 
 <details>
-<summary><b>Svi projekti (93)</b></summary>
+<summary><b>Svi projekti (94)</b></summary>
 
 **Web prodavnice**
 
@@ -33,6 +33,7 @@ Svaki projekat ispod ima svoj repozitorijum sa snimcima ekrana, tehnologijama i 
 | [Hemax Pro Wash](https://github.com/Svilenkovic/hemax-pro-wash-case-study) | Prodavnica profesionalne hemije, Leskovac | [hemaxprowash.com](https://hemaxprowash.com/) |
 | [Prva Lekcija](https://github.com/Svilenkovic/prva-lekcija-case-study) | Priprema za maturu, Zagreb | [prvalekcija.com](https://prvalekcija.com/) |
 | [Shop Poppers](https://github.com/Svilenkovic/shop-poppers-case-study) | Web prodavnica i katalog, Srbija | [shoppoppers.rs](https://shoppoppers.rs/) |
+| [ELINS](https://github.com/Svilenkovic/elins-case-study) | Prodavnica elektro-opreme, Novi Sad | [elinsshop.com](https://elinsshop.com/) |
 
 **Portali i platforme za porudžbine**
 
